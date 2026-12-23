@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10152b">
+<title>HG DIGITAL STORE</title>
+<style>
+:root{--bg:#0b1020;--panel:#151d35;--panel2:#1d2948;--ink:#f5f7ff;--muted:#aeb9d5;--accent:#7c5cff;--cyan:#27d6c5;--line:#2b385b}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#0b1020,#111b36);color:var(--ink);font:16px/1.5 system-ui,Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#0b1020ed;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.wrap{max-width:1100px;margin:auto;padding:0 18px}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{font-weight:900;letter-spacing:.5px;font-size:20px}.brand span{color:var(--cyan)}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:14px}
+.hero{padding:70px 0 45px;display:grid;grid-template-columns:1.4fr .8fr;gap:25px;align-items:center}
+.kicker{color:var(--cyan);font-weight:700;font-size:13px;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.03;margin:12px 0 18px}
+p{color:var(--muted)}.hero-card,.card,.panel{background:linear-gradient(145deg,var(--panel),#111a30);border:1px solid var(--line);border-radius:20px}
+.hero-card{padding:28px}.hero-card strong{font-size:26px;display:block}.pill{display:inline-block;padding:6px 11px;border-radius:30px;background:#203b50;color:var(--cyan);font-size:12px;font-weight:700}
+.btn{border:0;border-radius:12px;padding:12px 17px;background:var(--accent);color:white;font-weight:800;text-decoration:none;display:inline-block;cursor:pointer}
+.btn.alt{background:#203b50;color:#dffffb;border:1px solid #2e6b72}.btn.small{padding:8px 11px;font-size:13px}
+section{padding:35px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:20px}
+h2{font-size:30px;margin:0} .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{padding:20px;display:flex;flex-direction:column;min-height:210px}.emoji{font-size:30px}.card h3{margin:10px 0 3px}.price{font-size:22px;font-weight:900;color:var(--cyan);margin:12px 0}.card p{font-size:14px;margin:0}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:auto;padding-top:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel{padding:22px}.panel h3{margin-top:0}
+.methods{display:flex;flex-wrap:wrap;gap:10px}.method{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 13px}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px}
+input,textarea,select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#0c1429;color:var(--ink);margin:5px 0 12px}
+label{font-size:13px;color:var(--muted)}.admin{display:none}.admin.show{display:block}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.notice{font-size:13px;background:#342b1a;border:1px solid #725a2b;color:#ffe4a6;padding:12px;border-radius:12px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:45px}.grid{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}nav a{margin-left:9px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.nav{height:auto;padding:14px 0;align-items:flex-start;flex-direction:column}nav a{margin:0 14px 0 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="brand">HG <span>DIGITAL STORE</span></div><nav><a href="#products">Products</a><a href="#payments">Payments</a><a href="#contact">Contact</a><a href="#admin">Admin</a></nav></div></header>
+<main class="wrap">
+<section class="hero">
+<div><div class="kicker">Digital subscriptions & services</div><h1>Your digital world,<br><span style="color:var(--cyan)">made simple.</span></h1>
+<p>Explore digital services from HG DIGITAL STORE. Choose a product and place your order directly on WhatsApp.</p>
+<a class="btn" href="#products">Explore products</a> <a class="btn alt" href="https://wa.me/923254522531" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+<div class="hero-card"><span class="pill">WELCOME</span><strong>HG DIGITAL STORE</strong><p>Easy ordering · Clear prices · WhatsApp support</p><div class="methods"><span class="method">EasyPaisa</span><span class="method">JazzCash</span><span class="method">Bank transfer</span></div></div>
+</section>
+<section id="products"><div class="section-head"><div><div class="kicker">Our catalogue</div><h2>Products & prices</h2></div><span class="pill">Order on WhatsApp</span></div><div class="grid" id="productGrid"></div></section>
+<section id="payments"><div class="section-head"><div><div class="kicker">Checkout information</div><h2>Payment methods</h2></div></div>
+<div class="two"><div class="panel"><h3>Available methods</h3><div class="methods"><span class="method">EasyPaisa</span><span class="method">JazzCash</span><span class="method">Bank transfer</span></div><p>Payment account details will be added after you provide the correct receiving account information.</p></div>
+<div class="panel"><h3>Online payment</h3><p>Secure card / wallet checkout is not connected yet. To enable automatic online payments, the store needs a supported payment gateway account and a secure website backend.</p><a class="btn alt" href="https://wa.me/923254522531?text=I%20need%20payment%20details%20for%20HG%20DIGITAL%20STORE" target="_blank" rel="noopener">Request payment details</a></div></div></section>
+<section id="contact"><div class="panel"><div class="kicker">Need help?</div><h2>Contact HG DIGITAL STORE</h2><p>WhatsApp: 03254522531</p><a class="btn" href="https://wa.me/923254522531" target="_blank" rel="noopener">Order / Contact on WhatsApp</a></div></section>
+<section id="admin"><div class="section-head"><div><div class="kicker">Store management</div><h2>Admin panel (demo)</h2></div><button class="btn alt small" onclick="toggleAdmin()">Open / close</button></div>
+<div class="admin panel" id="adminPanel"><div class="notice">Demo only: changes are saved in this browser on this device. This is not a secure, hosted admin system. Do not use it for real customer or payment data.</div>
+<div class="row"><div><label>Admin demo password</label><input id="adminPass" type="password" placeholder="Enter demo password"></div><div style="display:flex;align-items:end"><button class="btn" onclick="loginAdmin()">Unlock demo editor</button></div></div>
+<div id="editor" style="display:none"><h3>Add / edit product</h3><input id="pName" placeholder="Product name"><div class="row"><input id="pPrice" placeholder="Price e.g. Rs. 350"><input id="pEmoji" placeholder="Icon e.g. 🎬"></div><textarea id="pDesc" placeholder="Short description"></textarea><button class="btn" onclick="saveProduct()">Save product</button> <button class="btn alt" onclick="resetForm()">Clear</button><div id="adminList"></div></div>
+</div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> HG DIGITAL STORE. All rights reserved. <br>Prices and availability should be confirmed before payment.</div></footer>
+<script>
+const defaults=[
+{name:"Netflix Premium",price:"Rs. 350",emoji:"🎬",desc:"30-day offer. Confirm availability before ordering."},
+{name:"Prime Video",price:"Rs. 350",emoji:"📺",desc:"30-day plan. Confirm availability before ordering."},
+{name:"Google Gemini Pro",price:"Rs. 1,000",emoji:"🤖",desc:"6-month offer. Confirm plan details before ordering."},
+{name:"Canva Pro",price:"Rs. 300",emoji:"🎨",desc:"1-month offer. Confirm availability before ordering."},
+{name:"ChatGPT Plus",price:"Contact for price",emoji:"✨",desc:"Ask us for current plan and availability."},
+{name:"CapCut Pro",price:"Contact for price",emoji:"✂️",desc:"Ask us for current plan and availability."},
+{name:"YouTube Premium",price:"Contact for price",emoji:"▶️",desc:"Ask us for current plan and availability."},
+{name:"Surfshark VPN",price:"Contact for price",emoji:"🔐",desc:"Ask us for current plan and availability."},
+{name:"NordVPN",price:"Contact for price",emoji:"🛡️",desc:"Ask us for current plan and availability."},
+{name:"Semrush Pro",price:"Contact for price",emoji:"📈",desc:"Ask us for current plan and availability."},
+{name:"Muse AI",price:"Contact for price",emoji:"🧠",desc:"Ask us for current plan and availability."}
+];
+let products=JSON.parse(localStorage.getItem("hg_products")||"null")||defaults, editing=-1;
+function render(){document.getElementById("productGrid").innerHTML=products.map((p,i)=>`<article class="card"><div class="emoji">${safe(p.emoji||"💻")}</div><h3>${safe(p.name)}</h3><p>${safe(p.desc||"Digital service")}</p><div class="price">${safe(p.price)}</div><div class="actions"><a class="btn small" target="_blank" rel="noopener" href="https://wa.me/923254522531?text=${encodeURIComponent("Assalam o Alaikum, I want to order "+p.name+" ("+p.price+"). Please share details.")}">Order on WhatsApp</a></div></article>`).join("");document.getElementById("year").textContent=new Date().getFullYear();renderAdmin()}
+function safe(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function toggleAdmin(){document.getElementById("adminPanel").classList.toggle("show")}
+function loginAdmin(){if(document.getElementById("adminPass").value==="HGDEMO"){document.getElementById("editor").style.display="block";renderAdmin()}else alert("Demo password is incorrect.")}
+function saveProduct(){let n=document.getElementById("pName").value.trim(),pr=document.getElementById("pPrice").value.trim();if(!n||!pr){alert("Enter product name and price.");return}let p={name:n,price:pr,emoji:document.getElementById("pEmoji").value||"💻",desc:document.getElementById("pDesc").value};if(editing<0)products.push(p);else products[editing]=p;localStorage.setItem("hg_products",JSON.stringify(products));resetForm();render()}
+function editProduct(i){let p=products[i];editing=i;document.getElementById("pName").value=p.name;document.getElementById("pPrice").value=p.price;document.getElementById("pEmoji").value=p.emoji;document.getElementById("pDesc").value=p.desc}
+function deleteProduct(i){if(confirm("Delete this product?")){products.splice(i,1);localStorage.setItem("hg_products",JSON.stringify(products));render()}}
+function resetForm(){editing=-1;["pName","pPrice","pEmoji","pDesc"].forEach(id=>document.getElementById(id).value="")}
+function renderAdmin(){let el=document.getElementById("adminList");if(el)el.innerHTML=products.map((p,i)=>`<div class="method" style="margin:8px 0">${safe(p.name)} — ${safe(p.price)} <button class="btn small" onclick="editProduct(${i})">Edit</button> <button class="btn alt small" onclick="deleteProduct(${i})">Delete</button></div>`).join("")}
+render();
+</script>
+</body></html>
