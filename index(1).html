@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10152b"><title>HG DIGITAL STORE</title>
+<style>
+:root{--bg:#0b1020;--panel:#151d35;--panel2:#1d2948;--ink:#f5f7ff;--muted:#aeb9d5;--accent:#7c5cff;--cyan:#27d6c5;--line:#2b385b}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#0b1020,#111b36);color:var(--ink);font:16px/1.5 system-ui,Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#0b1020ed;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.wrap{max-width:1100px;margin:auto;padding:0 18px}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{font-weight:900;letter-spacing:.5px;font-size:20px}.brand span{color:var(--cyan)}nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:14px}
+.hero{padding:65px 0 40px;display:grid;grid-template-columns:1.4fr .8fr;gap:25px;align-items:center}
+.kicker{color:var(--cyan);font-weight:700;font-size:13px;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.03;margin:12px 0 18px}p{color:var(--muted)}
+.hero-card,.card,.panel{background:linear-gradient(145deg,var(--panel),#111a30);border:1px solid var(--line);border-radius:20px}
+.hero-card{padding:28px}.hero-card strong{font-size:26px;display:block}.pill{display:inline-block;padding:6px 11px;border-radius:30px;background:#203b50;color:var(--cyan);font-size:12px;font-weight:700}
+.btn{border:0;border-radius:12px;padding:12px 17px;background:var(--accent);color:white;font-weight:800;text-decoration:none;display:inline-block;cursor:pointer}
+.btn.alt{background:#203b50;color:#dffffb;border:1px solid #2e6b72}.btn.small{padding:8px 11px;font-size:13px}
+section{padding:32px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:20px}
+h2{font-size:30px;margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{padding:20px;display:flex;flex-direction:column;min-height:210px}.emoji{font-size:30px}.card h3{margin:10px 0 3px}.price{font-size:22px;font-weight:900;color:var(--cyan);margin:12px 0}.card p{font-size:14px;margin:0}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:auto;padding-top:16px}.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.panel{padding:22px}.panel h3{margin-top:0}.methods{display:flex;flex-wrap:wrap;gap:10px}.method{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 13px}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px}
+input,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#0c1429;color:var(--ink);margin:5px 0 12px}
+label{font-size:13px;color:var(--muted)}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.hidden{display:none!important}
+.notice{font-size:13px;background:#342b1a;border:1px solid #725a2b;color:#ffe4a6;padding:12px;border-radius:12px;margin-bottom:14px}
+.status{font-size:13px;color:var(--cyan);min-height:22px}.admin-item{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:var(--panel2);padding:12px;border-radius:12px;margin:8px 0}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:40px}.grid{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}nav a{margin-left:9px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.nav{padding:14px 0;align-items:flex-start;flex-direction:column}nav a{margin:0 14px 0 0}.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="brand">HG <span>DIGITAL STORE</span></div><nav><a href="#products">Products</a><a href="#payments">Payments</a><a href="#contact">Contact</a><a href="#admin">Admin</a></nav></div></header>
+<main class="wrap">
+<section class="hero"><div><div class="kicker">Digital subscriptions & services</div><h1>Your digital world,<br><span style="color:var(--cyan)">made simple.</span></h1>
+<p>Explore digital services from HG DIGITAL STORE. Choose a product and place your order directly on WhatsApp.</p>
+<a class="btn" href="#products">Explore products</a> <a class="btn alt" href="https://wa.me/923254522531" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+<div class="hero-card"><span class="pill">WELCOME</span><strong>HG DIGITAL STORE</strong><p>Easy ordering · Clear prices · WhatsApp support</p><div class="methods"><span class="method">EasyPaisa</span><span class="method">JazzCash</span><span class="method">Bank transfer</span></div></div></section>
+<section id="products"><div class="section-head"><div><div class="kicker">Our catalogue</div><h2>Products & prices</h2></div><span class="pill">Order on WhatsApp</span></div><div class="grid" id="productGrid"><p>Loading products...</p></div></section>
+<section id="payments"><div class="section-head"><div><div class="kicker">Checkout information</div><h2>Payment methods</h2></div></div>
+<div class="two"><div class="panel"><h3>Available methods</h3><div class="methods"><span class="method">EasyPaisa</span><span class="method">JazzCash</span><span class="method">Bank transfer</span></div><p>Contact us for current payment details.</p></div>
+<div class="panel"><h3>Online payment</h3><p>Automatic card / wallet checkout is not connected yet.</p><a class="btn alt" href="https://wa.me/923254522531?text=I%20need%20payment%20details%20for%20HG%20DIGITAL%20STORE" target="_blank" rel="noopener">Request payment details</a></div></div></section>
+<section id="contact"><div class="panel"><div class="kicker">Need help?</div><h2>Contact HG DIGITAL STORE</h2><p>WhatsApp: 03254522531</p><a class="btn" href="https://wa.me/923254522531" target="_blank" rel="noopener">Order / Contact on WhatsApp</a></div></section>
+<section id="admin"><div class="section-head"><div><div class="kicker">Store management</div><h2>Admin panel</h2></div><button class="btn alt small" id="toggleAdmin">Open / close</button></div>
+<div class="panel hidden" id="adminPanel">
+<div class="notice">Admin access is checked by Firebase Authentication and Firestore Security Rules. Do not share your admin password.</div>
+<div id="loginBox"><h3>Admin login</h3><label>Email</label><input id="adminEmail" type="email" autocomplete="username" placeholder="Admin email"><label>Password</label><input id="adminPassword" type="password" autocomplete="current-password" placeholder="Admin password"><button class="btn" id="loginBtn">Login</button><div class="status" id="loginStatus"></div></div>
+<div id="editor" class="hidden"><div class="row" style="align-items:center"><h3>Manage products</h3><button class="btn alt small" id="logoutBtn">Logout</button></div>
+<label>Product name</label><input id="pName" placeholder="e.g. Netflix Premium"><div class="row"><div><label>Price</label><input id="pPrice" placeholder="e.g. 450"></div><div><label>Duration</label><input id="pDuration" placeholder="e.g. 30 days"></div></div>
+<div class="row"><div><label>Icon / emoji</label><input id="pEmoji" placeholder="🎬"></div><div><label>Description</label><input id="pDesc" placeholder="Short product description"></div></div>
+<button class="btn" id="saveBtn">Save product</button> <button class="btn alt" id="clearBtn">Clear</button><div class="status" id="adminStatus"></div><div id="adminList"></div></div>
+</div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> HG DIGITAL STORE. All rights reserved. Prices and availability should be confirmed before payment.</div></footer>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script>
+const firebaseConfig = {
+  apiKey: "AIzaSyBvqQwwbSa53k6qqEyaUdBfKk61OHVnyf4",
+  authDomain: "hg-digital-store.firebaseapp.com",
+  projectId: "hg-digital-store",
+  storageBucket: "hg-digital-store.firebasestorage.app",
+  messagingSenderId: "1017563770314",
+  appId: "1:1017563770314:web:7dd4d84499b61bfc153333"
+};
+firebase.initializeApp(firebaseConfig);
+const auth=firebase.auth(), db=firebase.firestore(), productsRef=db.collection("Products");
+const ADMIN_UID="pHwogbkh42S3SdWNJFeDeHJqVAA3";
+let products=[],editingId=null;
+const $=id=>document.getElementById(id);
+function safe(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function priceText(p){const v=p.Price??p.price??"Contact for price";return typeof v==="number"?"Rs. "+v:String(v).match(/^Rs\\.?/i)?String(v):"Rs. "+v;}
+function productName(p){return p.name??p.Name??"Unnamed product";}
+function productDesc(p){return p.description??p.desc??p.duration??"Digital service";}
+function renderProducts(){
+ const grid=$("productGrid");
+ if(!products.length){grid.innerHTML="<p>No products are listed yet. Please check again soon.</p>";return;}
+ grid.innerHTML=products.map(p=>`<article class="card"><div class="emoji">${safe(p.emoji||"💻")}</div><h3>${safe(productName(p))}</h3><p>${safe(productDesc(p))}</p><div class="price">${safe(priceText(p))}</div><div class="actions"><a class="btn small" target="_blank" rel="noopener" href="https://wa.me/923254522531?text=${encodeURIComponent("Assalam o Alaikum, I want to order "+productName(p)+" ("+priceText(p)+"). Please share details.")}">Order on WhatsApp</a></div></article>`).join("");
+}
+function renderAdmin(){
+ $("adminList").innerHTML=products.map(p=>`<div class="admin-item"><span><b>${safe(productName(p))}</b> — ${safe(priceText(p))} <small>${safe(p.duration||"")}</small></span><span><button class="btn small" data-edit="${safe(p.id)}">Edit</button> <button class="btn alt small" data-delete="${safe(p.id)}">Delete</button></span></div>`).join("");
+}
+async function loadProducts(){
+ try{const snap=await productsRef.get();products=snap.docs.map(d=>({id:d.id,...d.data()}));renderProducts();if(auth.currentUser?.uid===ADMIN_UID)renderAdmin();}
+ catch(e){$("productGrid").innerHTML="<p>Products could not be loaded. Check Firestore setup and security rules.</p>";console.error(e);}
+}
+function clearForm(){editingId=null;["pName","pPrice","pDuration","pEmoji","pDesc"].forEach(id=>$(id).value="");$("saveBtn").textContent="Save product";}
+async function saveProduct(){
+ const name=$("pName").value.trim(), rawPrice=$("pPrice").value.trim();
+ if(!name||!rawPrice){$("adminStatus").textContent="Enter product name and price.";return;}
+ const numeric=Number(rawPrice.replace(/[^\d.]/g,""));
+ const data={name,Price:Number.isFinite(numeric)&&numeric>0?numeric:rawPrice,duration:$("pDuration").value.trim(),emoji:$("pEmoji").value.trim()||"💻",description:$("pDesc").value.trim(),updatedAt:firebase.firestore.FieldValue.serverTimestamp()};
+ try{if(editingId)await productsRef.doc(editingId).update(data);else{data.createdAt=firebase.firestore.FieldValue.serverTimestamp();await productsRef.add(data);}
+ $("adminStatus").textContent="Product saved successfully.";clearForm();await loadProducts();}
+ catch(e){$("adminStatus").textContent="Save failed: "+e.message;}
+}
+$("toggleAdmin").onclick=()=>$("adminPanel").classList.toggle("hidden");
+$("loginBtn").onclick=async()=>{ $("loginStatus").textContent="";try{const cred=await auth.signInWithEmailAndPassword($("adminEmail").value.trim(),$("adminPassword").value);if(cred.user.uid!==ADMIN_UID){await auth.signOut();$("loginStatus").textContent="This account is not authorized as store admin.";return;}$("loginStatus").textContent="Login successful.";}catch(e){$("loginStatus").textContent="Login failed. Check email and password.";}}
+$("logoutBtn").onclick=()=>auth.signOut();
+$("saveBtn").onclick=saveProduct;$("clearBtn").onclick=clearForm;
+$("adminList").onclick=async e=>{const edit=e.target.dataset.edit,del=e.target.dataset.delete;if(edit){const p=products.find(x=>x.id===edit);if(!p)return;editingId=edit;$("pName").value=productName(p);$("pPrice").value=String(p.Price??p.price??"");$("pDuration").value=p.duration||"";$("pEmoji").value=p.emoji||"";$("pDesc").value=p.description||p.desc||"";$("saveBtn").textContent="Update product";window.scrollTo({top:$("admin").offsetTop,behavior:"smooth"});}if(del&&confirm("Delete this product?")){try{await productsRef.doc(del).delete();$("adminStatus").textContent="Product deleted.";await loadProducts();}catch(err){$("adminStatus").textContent="Delete failed: "+err.message;}}};
+auth.onAuthStateChanged(user=>{const allowed=!!user&&user.uid===ADMIN_UID;$("loginBox").classList.toggle("hidden",allowed);$("editor").classList.toggle("hidden",!allowed);if(user&&!allowed){auth.signOut();$("loginStatus").textContent="Unauthorized account."; }if(allowed)loadProducts();});
+$("year").textContent=new Date().getFullYear();loadProducts();
+</script>
+</body></html>
